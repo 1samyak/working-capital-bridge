@@ -1,0 +1,22 @@
+{
+  "start": "2026-01-01",
+  "end": "2026-12-31",
+  "accounts": [
+    {
+      "name": "receivables",
+      "kind": "asset",
+      "opening": 100,
+      "closing": 140,
+      "noncash_change": 10
+    },
+    {
+      "name": "payables",
+      "kind": "liability",
+      "opening": 70,
+      "closing": 110,
+      "noncash_change": 5
+    }
+  ],
+  "reported_cash_effect": 5,
+  "tolerance": 0.01
+}
